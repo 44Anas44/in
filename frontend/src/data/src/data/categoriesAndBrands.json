@@ -1,0 +1,30 @@
+{
+  "categories": [
+    {
+      "name": "Electronics",
+      "subcategories": [
+        {
+          "name": "Phones",
+          "subcategories": [
+            { "name": "Smartphones" },
+            { "name": "Feature Phones" }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "subcategories": [
+            {
+              "name": "Headphones",
+              "subcategories": [
+                { "name": "Wireless Headphones" },
+                { "name": "Wired Headphones" }
+              ]
+            },
+            { "name": "Chargers" }
+          ]
+        }
+      ]
+    }
+  ],
+  "brands": ["msi", "Baracuda", "R8", "REDRAGON", "Apple"]
+}
